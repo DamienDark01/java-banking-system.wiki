@@ -27,4 +27,12 @@ Welcome to the java-banking-system wiki!
 * previousTransaction is set as a negative value since it is a subtraction from the balance of the account.
 
 ### getPreviousTransaction()
-* 
+* This method checks whether the previousTransaction variable is greater or less than zero and displays the previousTransaction as required.
+* If the previousTransaction is less than zero, withdrawn amount is shown.
+* If the previousTransaction is greater than zero, depositted amount is shown.
+* If neither is available, it diplays that no transaction has occured.
+* Math.abs() method is used to show the absolute value instead of the negative value.
+
+### showMenu()
+* Displays all the options available to operate the banking system.
+* Switch cases for each operation done by the user is also coded in this method.
