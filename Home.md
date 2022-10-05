@@ -11,7 +11,7 @@ Welcome to the java-banking-system wiki!
 * customerId (string) : ID parsed into the constructor method.
 
 ## Methods
-* A constructor method parses the parameters taken from the instance.
+* A constructor method passes the arguments taken from the instance.
 * Non-static void methods are created.
 * Created methods are as follows :
 
