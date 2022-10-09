@@ -1,7 +1,7 @@
 Welcome to the java-banking-system wiki!
 
 ## Main method
-* An instance of the BankAccount object is created with the parameters.
+* An instance of the BankAccount object is created with the arguments.
 * showMenu() method is called for the created instance.
 
 ## Variables
